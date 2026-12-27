@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
 const apiUrl = (
-  import.meta.env.VITE_API_URL 
+  import.meta.env.VITE_API_URL || "http://localhost:5000"
 ).replace(/\/+$/, "");
 
 export default function Login({ setUser }) {
@@ -34,7 +34,7 @@ export default function Login({ setUser }) {
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-slate-50 p-4 sm:p-8">
+    <main className="flex min-h-screen items-center justify-center bg-linear-to-b from-blue-950 via-blue-800 to-blue-600 p-4 sm:p-8 md:bg-slate-50">
       <section className="grid w-full max-w-5xl overflow-hidden rounded-3xl bg-white shadow-xl shadow-slate-200/70 md:min-h-147.5 md:grid-cols-2">
         <div className="relative hidden flex-col justify-between overflow-hidden bg-linear-to-b from-blue-950 via-blue-800 to-blue-600 p-10 text-white md:flex lg:p-14">
           <div className="absolute -right-24 -top-20 h-80 w-80 rounded-full" />
